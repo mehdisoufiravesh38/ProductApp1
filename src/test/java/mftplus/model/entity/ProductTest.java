@@ -11,6 +11,7 @@ public class ProductTest {
                 1000
         );
 
+
         System.out.println(product);
 
         product.sabteMahsol();
