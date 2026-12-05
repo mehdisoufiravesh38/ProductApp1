@@ -14,6 +14,7 @@ import lombok.experimental.SuperBuilder;
 
 public class Zorof extends NonElectrical{
     private int chandTeke;
+    private String brandName;
 
     public boolean sehateTedadeTeke(int teke){
         if ( teke == chandTeke){
