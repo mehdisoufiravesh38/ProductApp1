@@ -18,6 +18,7 @@ public class Product {
 
     public void sabteMahsol(){
         System.out.println("Mahsol sabt shod.");
+
     }
     public void afzodanBeSabadeKharid(){
         System.out.println("Mahsol be sabade kharid ezafe shod");
