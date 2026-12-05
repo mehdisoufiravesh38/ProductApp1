@@ -8,10 +8,14 @@ public class ProductTest {
                 1,
                 "Samsung",
                 1.5,
-                1000);
+                1000
+        );
 
         System.out.println(product);
 
-        product.createProduct(product);
+        product.sabteMahsol();
+
+        product.afzodanBeSabadeKharid();
+
     }
 }
