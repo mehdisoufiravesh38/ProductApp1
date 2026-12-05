@@ -1,6 +1,16 @@
 package mftplus.model.entity;
 
-import java.util.TreeMap;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+import lombok.ToString;
+import lombok.experimental.SuperBuilder;
+
+@Getter
+@Setter
+@ToString
+@SuperBuilder
+@NoArgsConstructor
 
 public class NonElectrical extends Product{
     private int description;
