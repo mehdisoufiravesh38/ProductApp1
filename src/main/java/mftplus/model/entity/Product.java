@@ -11,7 +11,7 @@ import lombok.experimental.SuperBuilder;
 @SuperBuilder
 
 public class Product {
-    private int ProductId;
+    protected int ProductId;
     private String nameProduct;
     private double weightProduct;
     private double priceProduct;
