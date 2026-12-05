@@ -16,12 +16,10 @@ public class Product {
     private double weightProduct;
     private double priceProduct;
 
-    public void createProduct(Product product){
-        if (product == null){
-            System.out.println("There aren't any product");
-        }
-        else{
-            System.out.println("There are products");
-        }
+    public void sabteMahsol(){
+        System.out.println("Mahsol sabt shod.");
+    }
+    public void afzodanBeSabadeKharid(){
+        System.out.println("Mahsol be sabade kharid ezafe shod");
     }
 }
