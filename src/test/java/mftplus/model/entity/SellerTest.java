@@ -6,7 +6,6 @@ import lombok.*;
 @Setter
 @SuperBuilder
 @NoArgsConstructor
-@AllArgsConstructor
 @ToString
 
 public class SellerTest {
