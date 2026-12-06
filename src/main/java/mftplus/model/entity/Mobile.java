@@ -1,5 +1,13 @@
 package mftplus.model.entity;
 
+import lombok.*;
+
+@Getter
+@Setter
+@SuperBuilder
+@NoArgsConstructor
+@ToString
+
 public class Mobile extends Electrical{
     private int screensize;
 
