@@ -27,5 +27,14 @@ public class Electrical extends Product {
             return "kharab";
         }
     }
-
+    public boolean connectInternet(boolean internet){
+        if (internet == true){
+            System.out.println("Internet is connected");
+            return true;
+        }
+        else {
+            System.out.println("Internet is disconnected");
+            return false;
+        }
+    }
 }
