@@ -1,4 +1,4 @@
-package mftplus.model.entity;
+package mftplus.model;
 
 public class LenovoLaptop extends Laptop{
 

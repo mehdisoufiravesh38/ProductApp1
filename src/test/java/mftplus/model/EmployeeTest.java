@@ -1,4 +1,4 @@
-package mftplus.model.entity;
+package mftplus.model;
 
 public class EmployeeTest {
     public static void main(String[] args) {

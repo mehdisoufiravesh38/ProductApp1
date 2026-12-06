@@ -1,6 +1,4 @@
-package mftplus.model.entity;
-
-import java.util.Scanner;
+package mftplus.model;
 
 public class ProductTest {
     public static void main(String[] args) {

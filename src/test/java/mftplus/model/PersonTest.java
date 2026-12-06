@@ -1,4 +1,4 @@
-package mftplus.model.entity;
+package mftplus.model;
 
 import java.util.Scanner;
 
