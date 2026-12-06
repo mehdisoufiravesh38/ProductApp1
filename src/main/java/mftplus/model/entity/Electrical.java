@@ -37,4 +37,13 @@ public class Electrical extends Product {
             return false;
         }
     }
+    public boolean game(boolean etesalGame){
+        if (etesalGame == true){
+            System.out.println("ورود به بازی");
+            return true;
+        }
+        else {
+            return false;
+        }
+    }
 }
